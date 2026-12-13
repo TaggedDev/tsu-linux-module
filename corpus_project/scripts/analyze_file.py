@@ -5,6 +5,14 @@ import os
 import sys
 from collections import Counter
 
+def normalize(word):
+    word = word.lower()
+    while word and not word[0].isalpha() and word[0] != '-':
+        word = word[1:]
+    while word and not word[-1].isalpha() and word[-1] != '-':
+        word = word[:-1]
+    return word
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('path')

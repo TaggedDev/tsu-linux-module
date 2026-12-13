@@ -65,3 +65,41 @@
 - Использован существующий репозиторий: повторная инициализация и вложенный .git не нужны.
 - Запуск: scripts/pipeline.sh из папки проекта.
 - Эксперимент: удаление normalize, коммит сломанной версии и восстановление файла из рабочего коммита.
+
+- Рабочий коммит перед экспериментом: `5feb3d3`.
+- Восстановление: `git checkout 5feb3d3 -- corpus_project/scripts/analyze_file.py` из корня репозитория.
+- Сломанный пайплайн завершился с кодом 1: `NameError: name 'normalize' is not defined`.
+- После восстановления полный пайплайн завершился с кодом 0; результаты: `reports/stats.csv`, `reports/summary.txt`, рабочий журнал `logs/pipeline_YYYY-MM-DD.log`.
+- Проверка разницы: `git diff --cached -- corpus_project/scripts/analyze_file.py`; обычный `git diff -- corpus_project/scripts/analyze_file.py` пуст, поскольку checkout уже поместил восстановление в индекс.
+
+Вывод diff после восстановления:
+
+```diff
+diff --git a/corpus_project/scripts/analyze_file.py b/corpus_project/scripts/analyze_file.py
+index 873c913..6e3be01 100644
+--- a/corpus_project/scripts/analyze_file.py
++++ b/corpus_project/scripts/analyze_file.py
+@@ -5,6 +5,14 @@ import os
+ import sys
+ from collections import Counter
+ 
++def normalize(word):
++    word = word.lower()
++    while word and not word[0].isalpha() and word[0] != '-':
++        word = word[1:]
++    while word and not word[-1].isalpha() and word[-1] != '-':
++        word = word[:-1]
++    return word
++
+ def main():
+     parser = argparse.ArgumentParser()
+     parser.add_argument('path')
+```
+
+Без коммита рабочей версии перед экспериментом Git не гарантировал бы восстановление последних незакоммиченных изменений.
+В этом проекте файл уже отслеживался, а отдельный рабочий коммит зафиксировал точное состояние непосредственно перед удалением normalize.
+Коммит описывает снимок дерева файлов и ссылается на объекты их содержимого, а не является списком различий.
+Команда git checkout с хешем и путём извлекает содержимое файла из указанного снимка в рабочую папку и индекс, поэтому функция normalize вернулась полностью.
+Такая команда восстанавливает только выбранный файл, тогда как git checkout с одним хешем переключает весь репозиторий на коммит и обычно приводит к detached HEAD.
+После восстановления обычный git diff пуст, а git diff --cached показывает добавление функции относительно сломанного коммита.
+Повторный запуск подтвердил, что ошибка NameError устранена и пайплайн вновь создаёт статистику и сводку.
