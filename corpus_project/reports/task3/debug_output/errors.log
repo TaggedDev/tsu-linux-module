@@ -1,7 +1,0 @@
-/home/denis/tsu-linux/corpus_project/raw/cp1251_extra_1.txt | code 1 | iconv: conversion to `KRAKOZYABRA' is not supported Try `iconv --help' or `iconv --usage' for more information. 
-/home/denis/tsu-linux/corpus_project/raw/cp1251_extra_2.txt | code 1 | iconv: conversion to `KRAKOZYABRA' is not supported Try `iconv --help' or `iconv --usage' for more information. 
-/home/denis/tsu-linux/corpus_project/raw/cp1251_extra_3.txt | code 1 | iconv: conversion to `KRAKOZYABRA' is not supported Try `iconv --help' or `iconv --usage' for more information. 
-/home/denis/tsu-linux/corpus_project/raw/text2.txt | code 1 | iconv: conversion to `KRAKOZYABRA' is not supported Try `iconv --help' or `iconv --usage' for more information. 
-/home/denis/tsu-linux/corpus_project/raw/text3.txt | code 1 | iconv: conversion to `KRAKOZYABRA' is not supported Try `iconv --help' or `iconv --usage' for more information. 
-/home/denis/tsu-linux/corpus_project/raw/text5.txt | code 1 | iconv: conversion to `KRAKOZYABRA' is not supported Try `iconv --help' or `iconv --usage' for more information. 
-/home/denis/tsu-linux/corpus_project/raw/zz_broken.txt | code 1 | iconv: conversion to `KRAKOZYABRA' is not supported Try `iconv --help' or `iconv --usage' for more information. 

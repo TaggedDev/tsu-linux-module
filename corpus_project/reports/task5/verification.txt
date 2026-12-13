@@ -1,2 +1,0 @@
-Real successful cron runs: 3
-Daily schedule restored.

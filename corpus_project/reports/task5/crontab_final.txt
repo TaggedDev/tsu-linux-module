@@ -1,5 +1,0 @@
-# BEGIN TSU CORPUS PROJECT
-PATH=/usr/local/bin:/usr/bin:/bin
-0 3 * * * /home/denis/tsu-linux/corpus_project/scripts/pipeline.sh >> /home/denis/tsu-linux/corpus_project/logs/cron.log 2>&1
-0 4 * * 0 find /home/denis/tsu-linux/corpus_project/processed -maxdepth 1 -type f -name '*.txt' -mtime +30 -delete >> /home/denis/tsu-linux/corpus_project/logs/cleanup.log 2>&1
-# END TSU CORPUS PROJECT
