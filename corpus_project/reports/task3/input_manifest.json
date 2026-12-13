@@ -1,0 +1,52 @@
+[
+  {
+    "filename": "cp1251_extra_1.txt",
+    "bytes": 455,
+    "encoding": "unknown-8bit"
+  },
+  {
+    "filename": "cp1251_extra_2.txt",
+    "bytes": 205,
+    "encoding": "iso-8859-1"
+  },
+  {
+    "filename": "cp1251_extra_3.txt",
+    "bytes": 440,
+    "encoding": "unknown-8bit"
+  },
+  {
+    "filename": "space text.txt",
+    "bytes": 575,
+    "encoding": "utf-8"
+  },
+  {
+    "filename": "text1.txt",
+    "bytes": 567,
+    "encoding": "utf-8"
+  },
+  {
+    "filename": "text2.txt",
+    "bytes": 455,
+    "encoding": "unknown-8bit"
+  },
+  {
+    "filename": "text3.txt",
+    "bytes": 205,
+    "encoding": "iso-8859-1"
+  },
+  {
+    "filename": "text5.txt",
+    "bytes": 440,
+    "encoding": "unknown-8bit"
+  },
+  {
+    "filename": "zz_broken.txt",
+    "bytes": 16,
+    "encoding": "unknown-8bit"
+  },
+  {
+    "filename": "zzz_empty.txt",
+    "bytes": 0,
+    "encoding": "binary"
+  }
+]

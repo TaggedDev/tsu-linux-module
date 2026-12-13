@@ -1,0 +1,11 @@
+[2026-12-13 06:10:54] ERROR: cp1251_extra_1.txt (code 1)
+[2026-12-13 06:10:54] ERROR: cp1251_extra_2.txt (code 1)
+[2026-12-13 06:10:54] ERROR: cp1251_extra_3.txt (code 1)
+[2026-12-13 06:10:54] OK (utf-8): space text.txt
+[2026-12-13 06:10:54] OK (utf-8): text1.txt
+[2026-12-13 06:10:54] ERROR: text2.txt (code 1)
+[2026-12-13 06:10:54] ERROR: text3.txt (code 1)
+[2026-12-13 06:10:54] ERROR: text5.txt (code 1)
+[2026-12-13 06:10:54] ERROR: zz_broken.txt (code 1)
+[2026-12-13 06:10:54] OK (binary): zzz_empty.txt
+[2026-12-13 06:10:54] SUMMARY: success=3 errors=7 skipped=0

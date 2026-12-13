@@ -1,0 +1,542 @@
+[
+  {
+    "path": "reports/stats.csv",
+    "bytes": 2196
+  },
+  {
+    "path": "reports/summary.txt",
+    "bytes": 142
+  },
+  {
+    "path": "reports/task1/analyze_file.py",
+    "bytes": 1131
+  },
+  {
+    "path": "reports/task1/analyze_file.py.original",
+    "bytes": 1637
+  },
+  {
+    "path": "reports/task1/baseline.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task1/baseline.stderr.log",
+    "bytes": 75
+  },
+  {
+    "path": "reports/task1/baseline.stdout.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task1/cp1251.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task1/cp1251.stderr.log",
+    "bytes": 420
+  },
+  {
+    "path": "reports/task1/cp1251.stdout.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task1/cp1251_attempt.csv",
+    "bytes": 69
+  },
+  {
+    "path": "reports/task1/cp1251_input/cp1251.txt",
+    "bytes": 316
+  },
+  {
+    "path": "reports/task1/empty.csv",
+    "bytes": 69
+  },
+  {
+    "path": "reports/task1/empty.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task1/empty.stderr.log",
+    "bytes": 75
+  },
+  {
+    "path": "reports/task1/empty.stdout.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task1/min_words.csv",
+    "bytes": 69
+  },
+  {
+    "path": "reports/task1/min_words.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task1/min_words.stderr.log",
+    "bytes": 79
+  },
+  {
+    "path": "reports/task1/min_words.stdout.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task1/missing.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task1/missing.stderr.log",
+    "bytes": 84
+  },
+  {
+    "path": "reports/task1/missing.stdout.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task1/permission_denied.exitcode",
+    "bytes": 4
+  },
+  {
+    "path": "reports/task1/permission_denied.stderr.log",
+    "bytes": 48
+  },
+  {
+    "path": "reports/task1/permission_denied.stdout.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task1/report.md",
+    "bytes": 1243
+  },
+  {
+    "path": "reports/task1/run_stats.sh",
+    "bytes": 996
+  },
+  {
+    "path": "reports/task1/run_stats.sh.original",
+    "bytes": 479
+  },
+  {
+    "path": "reports/task1/stats.csv",
+    "bytes": 639
+  },
+  {
+    "path": "reports/task2/analyze_file.py",
+    "bytes": 1660
+  },
+  {
+    "path": "reports/task2/corpus_report.sh",
+    "bytes": 1463
+  },
+  {
+    "path": "reports/task2/csv_input/space, \"quoted\".txt",
+    "bytes": 575
+  },
+  {
+    "path": "reports/task2/csv_quotes.csv",
+    "bytes": 306
+  },
+  {
+    "path": "reports/task2/csv_quotes.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task2/csv_quotes.stderr.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task2/csv_quotes.stdout.log",
+    "bytes": 306
+  },
+  {
+    "path": "reports/task2/invalid_top.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task2/invalid_top.stderr.log",
+    "bytes": 19
+  },
+  {
+    "path": "reports/task2/invalid_top.stdout.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task2/report.md",
+    "bytes": 1203
+  },
+  {
+    "path": "reports/task2/run_stats.csv",
+    "bytes": 714
+  },
+  {
+    "path": "reports/task2/run_stats.sh",
+    "bytes": 1016
+  },
+  {
+    "path": "reports/task2/stats.csv",
+    "bytes": 1244
+  },
+  {
+    "path": "reports/task2/stats_no_stop.csv",
+    "bytes": 1168
+  },
+  {
+    "path": "reports/task2/stopwords.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task2/stopwords.stderr.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task2/stopwords.stdout.log",
+    "bytes": 1244
+  },
+  {
+    "path": "reports/task2/stopwords.txt",
+    "bytes": 75
+  },
+  {
+    "path": "reports/task2/top10.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task2/top10.stderr.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task2/top10.stdout.log",
+    "bytes": 1168
+  },
+  {
+    "path": "reports/task2/wrapper_compatibility.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task2/wrapper_compatibility.stderr.log",
+    "bytes": 79
+  },
+  {
+    "path": "reports/task2/wrapper_compatibility.stdout.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task3/conversion.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task3/conversion.stderr.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task3/conversion.stdout.log",
+    "bytes": 583
+  },
+  {
+    "path": "reports/task3/convert_corpus.sh",
+    "bytes": 1990
+  },
+  {
+    "path": "reports/task3/convert_corpus_debug.sh",
+    "bytes": 1996
+  },
+  {
+    "path": "reports/task3/convert_corpus_trap_demo.sh",
+    "bytes": 1996
+  },
+  {
+    "path": "reports/task3/debug.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task3/debug.stderr.log",
+    "bytes": 17847
+  },
+  {
+    "path": "reports/task3/debug.stdout.log",
+    "bytes": 569
+  },
+  {
+    "path": "reports/task3/debug_output/errors.log",
+    "bytes": 1256
+  },
+  {
+    "path": "reports/task3/debug_output/space text.txt",
+    "bytes": 575
+  },
+  {
+    "path": "reports/task3/debug_output/text1.txt",
+    "bytes": 567
+  },
+  {
+    "path": "reports/task3/debug_output/zzz_empty.txt",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task3/errors.log",
+    "bytes": 112
+  },
+  {
+    "path": "reports/task3/input_manifest.json",
+    "bytes": 885
+  },
+  {
+    "path": "reports/task3/original_raw/space text.txt",
+    "bytes": 575
+  },
+  {
+    "path": "reports/task3/original_raw/text1.txt",
+    "bytes": 567
+  },
+  {
+    "path": "reports/task3/original_raw/text2.txt",
+    "bytes": 818
+  },
+  {
+    "path": "reports/task3/original_raw/text3.txt",
+    "bytes": 379
+  },
+  {
+    "path": "reports/task3/original_raw/text5.txt",
+    "bytes": 809
+  },
+  {
+    "path": "reports/task3/processed_snapshot/cp1251_extra_1.txt",
+    "bytes": 818
+  },
+  {
+    "path": "reports/task3/processed_snapshot/cp1251_extra_2.txt",
+    "bytes": 379
+  },
+  {
+    "path": "reports/task3/processed_snapshot/cp1251_extra_3.txt",
+    "bytes": 809
+  },
+  {
+    "path": "reports/task3/processed_snapshot/errors.log",
+    "bytes": 112
+  },
+  {
+    "path": "reports/task3/processed_snapshot/space text.txt",
+    "bytes": 575
+  },
+  {
+    "path": "reports/task3/processed_snapshot/text1.txt",
+    "bytes": 567
+  },
+  {
+    "path": "reports/task3/processed_snapshot/text2.txt",
+    "bytes": 818
+  },
+  {
+    "path": "reports/task3/processed_snapshot/text3.txt",
+    "bytes": 379
+  },
+  {
+    "path": "reports/task3/processed_snapshot/text5.txt",
+    "bytes": 809
+  },
+  {
+    "path": "reports/task3/processed_snapshot/zzz_empty.txt",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task3/report.md",
+    "bytes": 1387
+  },
+  {
+    "path": "reports/task3/summary.txt",
+    "bytes": 31
+  },
+  {
+    "path": "reports/task3/trap_demo.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task3/trap_demo.stderr.log",
+    "bytes": 30
+  },
+  {
+    "path": "reports/task3/trap_demo.stdout.log",
+    "bytes": 285
+  },
+  {
+    "path": "reports/task3/trap_output/errors.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task3/trap_output/space text.txt",
+    "bytes": 575
+  },
+  {
+    "path": "reports/task3/trap_output/text1.txt",
+    "bytes": 567
+  },
+  {
+    "path": "reports/task3/trap_output/text2.txt",
+    "bytes": 818
+  },
+  {
+    "path": "reports/task3/trap_output/text3.txt",
+    "bytes": 379
+  },
+  {
+    "path": "reports/task3/trap_output/text5.txt",
+    "bytes": 809
+  },
+  {
+    "path": "reports/task3/valid_only.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task3/valid_only.stderr.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task3/valid_only.stdout.log",
+    "bytes": 285
+  },
+  {
+    "path": "reports/task3/valid_output/errors.log",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task3/valid_output/space text.txt",
+    "bytes": 575
+  },
+  {
+    "path": "reports/task3/valid_output/text1.txt",
+    "bytes": 567
+  },
+  {
+    "path": "reports/task3/valid_output/text2.txt",
+    "bytes": 818
+  },
+  {
+    "path": "reports/task3/valid_output/text3.txt",
+    "bytes": 379
+  },
+  {
+    "path": "reports/task3/valid_output/text5.txt",
+    "bytes": 809
+  },
+  {
+    "path": "reports/task3/zz_broken.txt",
+    "bytes": 16
+  },
+  {
+    "path": "reports/task4/analyze_file.py",
+    "bytes": 1660
+  },
+  {
+    "path": "reports/task4/convert_corpus.sh",
+    "bytes": 1990
+  },
+  {
+    "path": "reports/task4/corpus_report.sh",
+    "bytes": 1463
+  },
+  {
+    "path": "reports/task4/first_run.csv",
+    "bytes": 1971
+  },
+  {
+    "path": "reports/task4/first_run.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task4/first_run.log",
+    "bytes": 978
+  },
+  {
+    "path": "reports/task4/new_file_run.csv",
+    "bytes": 2196
+  },
+  {
+    "path": "reports/task4/new_file_run.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task4/new_file_run.log",
+    "bytes": 939
+  },
+  {
+    "path": "reports/task4/pipeline.sh",
+    "bytes": 1678
+  },
+  {
+    "path": "reports/task4/report.md",
+    "bytes": 1018
+  },
+  {
+    "path": "reports/task4/run_stats.sh",
+    "bytes": 1016
+  },
+  {
+    "path": "reports/task4/second_run.csv",
+    "bytes": 1971
+  },
+  {
+    "path": "reports/task4/second_run.exitcode",
+    "bytes": 2
+  },
+  {
+    "path": "reports/task4/second_run.log",
+    "bytes": 885
+  },
+  {
+    "path": "reports/task4/stopwords.txt",
+    "bytes": 75
+  },
+  {
+    "path": "reports/task4/summary.txt",
+    "bytes": 142
+  },
+  {
+    "path": "reports/task5/cleanup_preview.txt",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task5/cron_service.txt",
+    "bytes": 1417
+  },
+  {
+    "path": "reports/task5/cron_test.log",
+    "bytes": 2802
+  },
+  {
+    "path": "reports/task5/crontab_before.stderr",
+    "bytes": 21
+  },
+  {
+    "path": "reports/task5/crontab_before.txt",
+    "bytes": 0
+  },
+  {
+    "path": "reports/task5/crontab_daily.txt",
+    "bytes": 389
+  },
+  {
+    "path": "reports/task5/crontab_final.txt",
+    "bytes": 389
+  },
+  {
+    "path": "reports/task5/crontab_test.txt",
+    "bytes": 389
+  },
+  {
+    "path": "reports/task5/crontab_test_installed.txt",
+    "bytes": 389
+  },
+  {
+    "path": "reports/task5/report.md",
+    "bytes": 1641
+  },
+  {
+    "path": "reports/task5/server_time.txt",
+    "bytes": 26
+  },
+  {
+    "path": "reports/task5/verification.txt",
+    "bytes": 54
+  }
+]
